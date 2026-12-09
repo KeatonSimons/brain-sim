@@ -1,0 +1,22 @@
+{"ts": 1767268942.8, "run": "r-17", "step": "user_message", "text": "(synthetic text that the adapter never copies)"}
+{"ts": 1767268965.9, "run": "r-17", "step": "memory_lookup"}
+{"ts": 1767268980.8, "run": "r-18", "step": "user_message", "text": "(synthetic text that the adapter never copies)"}
+{"ts": 1767268982.6, "run": "r-17", "step": "plan"}
+{"ts": 1767268984.9, "run": "r-18", "step": "memory_lookup"}
+{"ts": 1767269007.9, "run": "r-17", "step": "tool_call", "tool": "shell", "status": "ok"}
+{"ts": 1767269019.9, "run": "r-18", "step": "plan"}
+{"ts": 1767269040.4, "run": "r-18", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269044.6, "run": "r-17", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269056.2, "run": "r-17", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269077.5, "run": "r-18", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269079.6, "run": "r-17", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269088.2, "run": "r-17", "step": "tool_call", "tool": "edit_file", "status": "ok"}
+{"ts": 1767269101.9, "run": "r-18", "step": "tool_call", "tool": "edit_file", "status": "ok"}
+{"ts": 1767269108.5, "run": "r-18", "step": "tool_call", "tool": "edit_file", "status": "ok"}
+{"ts": 1767269110.5, "run": "r-17", "step": "tool_call", "tool": "shell", "status": "ok"}
+{"ts": 1767269115.9, "run": "r-17", "step": "memory_write"}
+{"ts": 1767269121.0, "run": "r-18", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269146.9, "run": "r-17", "step": "assistant_message", "text": "(synthetic text that the adapter never copies)"}
+{"ts": 1767269155.6, "run": "r-18", "step": "tool_call", "tool": "grep", "status": "ok"}
+{"ts": 1767269172.9, "run": "r-18", "step": "memory_write"}
+{"ts": 1767269188.9, "run": "r-18", "step": "assistant_message", "text": "(synthetic text that the adapter never copies)"}

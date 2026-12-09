@@ -1,0 +1,121 @@
+{
+ "format": "brain-sim/1",
+ "generated": "2026-01-01T12:59:00Z",
+ "window": 3600,
+ "setup": {
+  "memoryNotes": 12,
+  "importantNotes": 2,
+  "linkedNotes": 0,
+  "hooks": 2,
+  "guards": 0,
+  "schedules": 0
+ },
+ "baseline": {
+  "prompt": 3,
+  "act": 10,
+  "reply": 3
+ },
+ "events": [
+  {
+   "t": "2026-01-01T12:10:00Z",
+   "kind": "prompt",
+   "session": "my-session",
+   "agent": 0
+  },
+  {
+   "t": "2026-01-01T12:10:09Z",
+   "kind": "hook",
+   "session": "my-session",
+   "agent": 0,
+   "hook": "UserPromptSubmit"
+  },
+  {
+   "t": "2026-01-01T12:10:18Z",
+   "kind": "recall",
+   "session": "my-session",
+   "agent": 0
+  },
+  {
+   "t": "2026-01-01T12:10:27Z",
+   "kind": "plan",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "TodoWrite"
+  },
+  {
+   "t": "2026-01-01T12:10:36Z",
+   "kind": "search",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Grep",
+   "ok": true
+  },
+  {
+   "t": "2026-01-01T12:10:45Z",
+   "kind": "read",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Read",
+   "ok": true
+  },
+  {
+   "t": "2026-01-01T12:11:54Z",
+   "kind": "act",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Edit",
+   "ok": true
+  },
+  {
+   "t": "2026-01-01T12:11:03Z",
+   "kind": "act",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Bash",
+   "ok": false
+  },
+  {
+   "t": "2026-01-01T12:11:12Z",
+   "kind": "error",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Bash"
+  },
+  {
+   "t": "2026-01-01T12:11:21Z",
+   "kind": "act",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Bash",
+   "ok": true
+  },
+  {
+   "t": "2026-01-01T12:11:30Z",
+   "kind": "correct",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Bash"
+  },
+  {
+   "t": "2026-01-01T12:11:39Z",
+   "kind": "remember",
+   "session": "my-session",
+   "agent": 0,
+   "tool": "Write",
+   "ok": true
+  },
+  {
+   "t": "2026-01-01T12:12:48Z",
+   "kind": "reply",
+   "session": "my-session",
+   "agent": 0
+  },
+  {
+   "t": "2026-01-01T12:12:57Z",
+   "kind": "hook",
+   "session": "my-session",
+   "agent": 0,
+   "hook": "Stop"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>brain-sim</title>
+<meta name="description" content="Watch an AI agent setup think, on a real 3D brain.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-label="A 3D brain. Regions light up as the agent setup works."></canvas>
+
+<header id="brand">
+  <div class="wordmark">brain<span>-</span>sim</div>
+  <div class="sub" id="sub">An agent setup, on a real brain</div>
+  <div class="row"><div class="pill" id="pill" hidden></div><button id="about" type="button" aria-label="About this picture, credits and licences" hidden>About</button></div>
+</header>
+
+<aside id="status">
+  <div class="clock" id="clock">&nbsp;</div>
+  <div class="mode" id="mode">&nbsp;</div>
+  <div class="sessions" id="sessions"></div>
+</aside>
+
+<div id="warn" role="status" hidden></div>
+<div id="caption" aria-live="polite"></div>
+
+<div id="timeline" role="slider" tabindex="0" aria-label="Replay position in the last hour" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <canvas id="tl"></canvas>
+  <div id="playhead"></div>
+  <div class="tl-ends"><span id="tl-a"></span><span id="tl-b"></span></div>
+</div>
+
+<div id="hint" hidden>Click a region or use the arrow keys <span class="sep">·</span> Space pauses <span class="sep">·</span> Drop a JSON file to view it</div>
+<div id="tip" hidden></div>
+<section id="card" aria-live="polite"></section>
+<div id="drop" hidden><div>Drop a brain-sim JSON file to view it</div></div>
+<div id="loading">Loading the brain (9 MB)…</div>
+<noscript><div class="nojs">brain-sim needs JavaScript and WebGL to draw the brain.</div></noscript>
+
+<script>window.addEventListener('error', function () { var w = document.getElementById('warn'); if (w) { w.hidden = false; w.textContent = 'The page hit an error and may not be drawing. Reload to try again.'; } var l = document.getElementById('loading'); if (l) l.textContent = 'The brain could not be drawn'; });</script>
+<script>var module = { exports: {} }, exports = module.exports;</script>
+<script src="vendor/three.cjs"></script>
+<script>window.THREE = module.exports;</script>
+<script src="regions.js"></script>
+<script src="brain-mesh.js"></script>
+<script src="demo-data.js"></script>
+<script src="data.js" onerror="this.remove()"></script>
+<script src="app.js"></script>
+</body>
+</html>

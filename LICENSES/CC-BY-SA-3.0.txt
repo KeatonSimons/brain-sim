@@ -1,0 +1,10 @@
+The brain mesh in web/brain-mesh.js is licensed under the Creative Commons
+Attribution-ShareAlike 3.0 Unported licence (CC BY-SA 3.0).
+
+  Licence deed:  https://creativecommons.org/licenses/by-sa/3.0/
+  Legal code:    https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+Section 4(a) of that licence allows a copy of the licence OR its URI to accompany the
+work; this file carries the URI. Attribution, changes and share-alike terms: see NOTICE.
+
+Original work: "Brain for Blender" by Anderson M. Winkler, https://brainder.org

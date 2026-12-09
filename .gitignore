@@ -1,0 +1,8 @@
+# your own adapter output: it describes YOUR setup, keep it off the internet
+web/data.js
+web/*.tmp
+# local build progress frames (not part of the project)
+progress/
+__pycache__/
+*.pyc
+.DS_Store

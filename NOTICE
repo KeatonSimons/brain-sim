@@ -1,0 +1,39 @@
+brain-sim
+=========
+
+The code in this repository is MIT licensed (see LICENSE). Three things in it are
+not ours and keep their own licences.
+
+1. The brain mesh: web/brain-mesh.js
+   Source: "Brain for Blender" by Anderson M. Winkler, https://brainder.org/download/brain-for-blender/
+   Licence: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+            https://creativecommons.org/licenses/by-sa/3.0/  (full legal code: .../by-sa/3.0/legalcode)
+   What it is: one FreeSurfer subject's cortical surface split into the 68 Desikan-Killiany
+   parcels, plus FreeSurfer subcortical structures (hippocampus, amygdala, thalamus, caudate,
+   putamen, pallidum, nucleus accumbens, ventral diencephalon, cerebellar cortex, brainstem).
+   Changes made: ventricles, white matter and corpus callosum dropped; every structure
+   decimated by vertex clustering (1.35 mm cortex grid, 0.7 mm subcortical grid); normals
+   recomputed; positions re-centred and stored as 0.01 mm integers; packed into one
+   JavaScript file by tools/meshpack.py.
+
+   SHARE-ALIKE: web/brain-mesh.js is an adaptation of a CC BY-SA 3.0 work, so it is itself
+   licensed CC BY-SA 3.0. If you share it or a further change of it, you must credit
+   Anderson M. Winkler / brainder.org, link the licence, say what you changed, and share
+   your version under CC BY-SA 3.0 (or a compatible licence). The MIT licence does NOT
+   apply to the mesh. The page shows this credit on its "About this picture" card.
+
+   Not checked: the meshes come from a FreeSurfer reconstruction. Whether any FreeSurfer
+   licence term reaches the derived surfaces has not been verified by this project. If you
+   plan commercial use of the mesh, check that yourself first.
+
+2. three.js r170: web/vendor/three.cjs
+   Copyright 2010-2024 three.js authors. MIT licence. Full text: LICENSES/three.js-MIT.txt
+
+3. IBM Plex Sans (variable): web/vendor/IBMPlexSans-var.ttf
+   Copyright 2019 IBM Corp. (Reserved Font Name "Plex"), unmodified. SIL Open Font License 1.1. Full text: LICENSES/OFL-1.1-IBM-Plex.txt
+
+Everything else (the region map, the event format, the adapters, the demo generator, the
+page and the docs) is original to brain-sim and MIT licensed. The screenshots in
+docs/screenshots show the CC BY-SA mesh, so they carry the mesh's attribution and
+share-alike terms. The page credits the mesh on its "About this picture" card, which the
+About button opens on every screen size.
